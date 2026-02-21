@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Prince Rauniyar — Portfolio</title>
+    <meta name="description"
+        content="Prince Rauniyar — Frontend Engineer & BCA student. Projects: ATM, Myntra Clone, Calculator, Typing Test." />
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <nav class="nav">
+                <div class="brand">
+                    <div class="logo">PR</div>
+                    <div>
+                        <div class="brand-name">Prince Rauniyar</div>
+                        <div class="muted small">Frontend Engineer </div>
+                    </div>
+                </div>
+
+                <div class="nav-links" role="navigation" aria-label="main navigation">
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#education">Education</a>
+                    <a href="#contact">Contact</a>
+                    <a class="cta" href="#contact">Hire Me</a>
+                </div>
+
+                <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+            </nav>
+
+            <!-- mobile menu -->
+            <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
+                <div class="card mobile-card">
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#education">Education</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- HERO -->
+            <section class="hero" id="home">
+                <div class="hero-left">
+                    <p class="muted">Hello — I'm</p>
+                    <h1>Prince Rauniyar</h1>
+                    <p class="lead">Enthusiastic BCA student & frontend engineer. I build responsive, accessible
+                        websites and small software projects using HTML, CSS, JavaScript, Java, and MySQL.</p>
+                    <div class="actions">
+                        <a class="cta" href="#projects">See my work</a>
+                        <a class="btn-outline" href="#contact">Contact</a>
+                    </div>
+
+                    <a class="download-btn" href="Prince Rauniyar-Resume.pdf" download>📄 Download Resume</a>
+
+
+                    <div class="stat-row">
+                        <div class="card stat">
+                            <div class="stat-num">BCA</div>
+                            <div class="muted small">BBD University (2026)</div>
+                        </div>
+                        <div class="card stat">
+                            <div class="stat-num">3+</div>
+                            <div class="muted small">Projects & Exhibitions</div>
+                        </div>
+                    </div>
+                </div>
+
+                <aside class="card hero-right" aria-hidden="false">
+                    <div class="profile-pic">
+                        <img src="assets/profile.png" alt="Prince Rauniyar" />
+                    </div>
+                </aside>
+            </section>
+
+            <!-- ABOUT -->
+            <section id="about" class="section">
+                <div class="section-title">
+                    <div class="h2">About me</div>
+                    <div class="muted">Who I am & what I do</div>
+                </div>
+                <div class="card">
+                    <p>I'm an enthusiastic BCA student with hands-on experience in Java, Python, C, HTML, CSS,
+                        JavaScript, and MySQL. I’ve developed real-world projects like an ATM Management System, a
+                        Myntra Clone, and a Typing Speed Test, some of which were showcased at technical exhibitions.
+                        </p><p>
+                        I enjoy building responsive, user-friendly interfaces and solving real-world problems through
+                        code. I'm particularly interested in frontend development and constantly improving my skills in
+                        React.js, UI/UX design, and modern web technologies.</p><p>
+                        Currently, I’m seeking internships or junior frontend roles where I can contribute meaningfully,
+                        work with industry professionals, and grow as a developer.
+                    </p>
+                    <p style="margin-top:8px"><strong>🔹Contact:</strong> princerauniyar3000712@gmail.com |
+                        +91-9305312530</p>
+                    <p style="margin-top:8px"><strong>🔹GitHub:</strong> <a href="https://github.com/techprince0777"
+                            target="_blank" rel="noopener">github.com/techprince0777</a></p>
+                </div>
+            </section>
+
+            <!-- PROJECTS -->
+            <section id="projects" class="section">
+                <div class="section-title">
+                    <div class="h2">Featured projects</div>
+                    <div class="muted">Selected works from academics & exhibitions</div>
+                </div>
+
+                <div class="projects">
+                    <!-- ATM -->
+                    <article class="project card">
+                        <img src="assets/atm.png" alt="ATM Project Screenshot" class="project-img">
+                        <h3>ATM Management System</h3>
+                        <p class="muted">C console application — multi-bank support, PIN auth, deposit/withdrawal,
+                            balance inquiry. Demonstrated in exhibition.</p>
+                        <div class="project-actions">
+                            <a class="btn-outline" href="#">View</a>
+                            <a class="btn-outline" href="#">Code</a>
+                        </div>
+                    </article>
+
+                    <!-- Myntra -->
+                    <article class="project card">
+                        <img src="assets/myntra.png" alt="Myntra Clone Screenshot" class="project-img">
+                        <h3>Myntra Clone</h3>
+                        <p class="muted">Responsive e-commerce clone using HTML/CSS/JS with product listing, filters,
+                            cart & wishlist (LocalStorage).</p>
+                        <div class="project-actions">
+                            <a class="btn-outline" href="#">View</a>
+                            <a class="btn-outline" href="#">Code</a>
+                        </div>
+                    </article>
+
+                    <!-- Calculator -->
+                    <article class="project card">
+                        <img src="assets/calculator.png" alt="Calculator Screenshot" class="project-img">
+                        <h3>Calculator UI</h3>
+                        <p class="muted">Modern calculator UI prototype — design & interaction implemented in JavaScript
+                            (UI screenshot shown).</p>
+                        <div class="project-actions">
+                            <a class="btn-outline" href="#">View</a>
+                            <a class="btn-outline" href="https://github.com/techprince0777/calculator-app">Code</a>
+                        </div>
+                    </article>
+
+                    <!-- Typing Test -->
+                    <article class="project card">
+                        <img src="assets/typing.png" alt="Typing Test Screenshot" class="project-img">
+                        <h3>Typing Speed Test</h3>
+                        <p class="muted">Typing speed & accuracy tester built with vanilla JS. Used as exhibition demo.
+                        </p>
+                        <div class="project-actions">
+                            <a class="btn-outline" href="#">View</a>
+                            <a class="btn-outline"
+                                href="https://github.com/techprince0777/Typing-Speed-Test-App">Code</a>
+                        </div>
+                    </article>
+
+                    <!-- QR Generator -->
+                    <article class="project card">
+                        <img src="assets/Qr.png" alt="Qr Screenshot" class="project-img">
+                        <h3>Qr Generator App</h3>
+                        <p class="muted">Generate custom QR codes using vanilla JS. Supports text & links.</p>
+                        <div class="project-actions">
+                            <a class="btn-outline" href="#">View</a>
+                            <a class="btn-outline" href="https://github.com/techprince0777/Qr_Generator">Code</a>
+                        </div>
+                    </article>
+
+                    <!-- Quiz App -->
+                    <article class="project card">
+                        <img src="assets/Quiezapp.png" alt="Quiz App Screenshot" class="project-img">
+                        <h3>Quiz App</h3>
+                        <p class="muted">Interactive quiz application built with JS. Multiple-choice questions with
+                            scoring system.</p>
+                        <div class="project-actions">
+                            <a class="btn-outline" href="#">View</a>
+                            <a class="btn-outline" href="https://github.com/techprince0777/Quiz-game-app">Code</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- SKILLS -->
+            <section id="skills" class="section">
+                <div class="section-title">
+                    <div class="h2">Skills</div>
+                    <div class="muted">Technologies & tools</div>
+                </div>
+                <div class="card skills-card">
+                    <div class="skills">
+                        <div class="skill">HTML</div>
+                        <div class="skill">CSS</div>
+                        <div class="skill">JavaScript</div>
+                        <div class="skill">Java</div>
+                        <div class="skill">Python</div>
+                        <div class="skill">C</div>
+                        <div class="skill">MySQL</div>
+                        <div class="skill">Figma</div>
+                        <div class="skill">Microsoft Tools</div>
+                    </div>
+                    <div class="workflow">
+                        <div class="h3">Selected work process</div>
+                        <ol class="muted small-list">
+                            <li>Research & discovery</li>
+                            <li>Wireframes & design</li>
+                            <li>Implementation & testing</li>
+                            <li>Deploy & iterate</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <!-- EDUCATION -->
+            <section id="education" class="section">
+                <div class="section-title">
+                    <div class="h2">Education</div>
+                    <div class="muted">Academic background</div>
+                </div>
+                <div class="card">
+                    <ul class="muted small-list">
+                        <li><strong>BCA</strong> — Babu Banarasi Das University, Lucknow (Pursuing, 2026)</li>
+                        <li><strong>Intermediate</strong> — C.R.T.S.V.M Intermediate College Siswa Bazar (2022)</li>
+                        <li><strong>High School</strong> — C.R.T.S.V.M Intermediate College Siswa Bazar (2020)</li>
+                    </ul>
+                </div>
+
+                <div class="card" style="margin-top:16px">
+                    <div class="h2">Achievements & Certifications</div>
+                    <ul class="muted small-list">
+                        <li>DOAP — Chaubey World Institute</li>
+                        <li>CCC — NIELIT</li>
+                        <li>Excel Crash Course — Satish Dhawale</li>
+                        <li>Participated in BBD Software Exhibition</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- CONTACT -->
+            <section id="contact" class="section">
+                <div class="section-title">
+                    <div class="h2">Contact</div>
+                    <div class="muted">Let's build something together</div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="card contact-card">
+                        <form id="contactForm">
+                            <label class="muted">Name</label>
+                            <input name="name" id="name" placeholder="Your name" required>
+
+                            <label class="muted" style="margin-top:8px">Email</label>
+                            <input name="email" id="email" type="email" placeholder="you@example.com" required>
+
+                            <label class="muted" style="margin-top:8px">Message</label>
+                            <textarea name="message" id="message" rows="5" placeholder="Tell me about your project..."
+                                required></textarea>
+
+                            <div class="form-row">
+                                <button type="submit" id="submitBtn">Send</button>
+                                <div class="muted small">Or email: <a
+                                        href="mailto:princerauniyar3000712@gmail.com">princerauniyar3000712@gmail.com</a>
+                                </div>
+                            </div>
+                            <div id="formStatus" class="form-status"></div>
+                        </form>
+                    </div>
+
+                    <aside>
+                        <div class="card contact-info">
+                            <h3>Get in touch</h3>
+                            <p class="muted">Open to freelance and full-time opportunities. Remote available — open to
+                                relocation.</p>
+
+                            <div class="info-row">
+                                <div class="muted">Location</div>
+                                <div class="bold">Siswa Bazar, Maharajganj (U.P)</div>
+                            </div>
+
+                            <div class="info-row" style="margin-top:12px">
+                                <div class="muted">Social</div>
+                                <div style="display:flex;gap:8px;margin-top:8px">
+                                    <a class="btn-outline" href="https://github.com/techprince0777"
+                                        target="_blank">GitHub</a>
+                                    <a class="btn-outline" href="https://www.linkedin.com/in/prince-rauniyar-b12970277/"
+                                        target="_blank">LinkedIn</a>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="muted">© <span id="year"></span> Prince Rauniyar — Built with care.</div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

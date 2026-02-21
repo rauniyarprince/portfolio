@@ -1,0 +1,152 @@
+:root{
+  --bg:#0f1724;
+  --panel:#0b1220;
+  --muted:#94a3b8;
+  --accent:#ffb86b;
+  --accent-2:#ff7aa2;
+  --glass: rgba(255,255,255,0.03);
+  --radius:14px;
+  --container:1100px;
+  --transition:240ms cubic-bezier(.2,.9,.25,1);
+  color-scheme: dark;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: linear-gradient(195deg, var(--bg) 0%, #020617 100%);
+  color:#e6eef8;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+  padding:24px 0;
+}
+a{color:inherit;text-decoration:none}
+.container{max-width:var(--container);margin:0 auto;padding:0 20px}
+
+/* NAV */
+header{position:sticky;top:12px;z-index:40}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);backdrop-filter:blur(6px);border-radius:12px}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:grid;place-items:center;font-weight:700;color:#071124}
+.brand-name{font-weight:700}
+.nav-links{display:flex;gap:18px;align-items:center}
+.nav-links a{padding:8px 12px;border-radius:8px;transition:var(--transition)}
+.nav-links a:hover{background:var(--glass)}
+.cta{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#071124;padding:8px 12px;border-radius:10px;font-weight:600}
+
+/* mobile */
+.menu-btn{display:none;background:transparent;border:0;color:var(--muted);font-size:20px}
+.mobile-menu{display:none}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;padding:85px 0}
+.hero-left h1{font-size:clamp(28px,5vw,44px);margin:0 0 10px}
+.lead{color:var(--muted);font-size:16px;margin-bottom:18px}
+.actions{display:flex;gap:12px;align-items:center}
+.btn-outline{padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:transparent}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:16px;box-shadow:0 6px 20px rgba(2,6,23,0.5)}
+.profile-pic{width:100%;height:420px;border-radius:12px;overflow:hidden;display:grid;place-items:center;background:linear-gradient(180deg,#0b1220,#071124)}
+.profile-pic img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* small stats row */
+.stat-row{display:flex;gap:12px;margin-top:18px}
+.stat{padding:10px;border-radius:10px}
+.stat-num{font-weight:700}
+
+/* sections */
+.section{padding:50px 0}
+.section-title{display:flex;align-items:center;gap:12px;margin-bottom:18px;}
+.h2{font-size:20px;font-weight:700}
+.h3{font-size:16px;font-weight:700}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+.small-list{margin:0 0 0 18px}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.project{padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent)}
+.project-img{border-radius:10px;height:160px;object-fit:cover;width:100%}
+.project-actions{margin-top:10px;display:flex;gap:8px}
+
+/* skills */
+.skills-card{display:flex;flex-direction:column;gap:14px}
+.skills{display:flex;flex-wrap:wrap;gap:12px}
+.skill{padding:8px 12px;border-radius:999px;background:rgba(255,255,255,0.03)}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 420px;gap:20px}
+form input, form textarea{width:100%;padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+form button{padding:10px 14px;border-radius:10px;border:0;background:var(--accent);color:#071124;font-weight:700;cursor:pointer}
+.form-row{margin-top:12px;display:flex;gap:12px;align-items:center}
+.form-status{margin-top:8px;color:var(--accent)}
+.contact-card{padding:18px}
+.contact-info h3{margin-top:0}
+.info-row{margin-top:12px}
+
+/* footer */
+footer{padding:30px 0;color:var(--muted);text-align:center}
+
+/* responsive */
+@media (max-width:1100px){
+  .hero{grid-template-columns:1fr 360px}
+  .projects{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+}
+/* Resume Download Button */
+.download-btn {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 16px;
+  background: linear-gradient(90deg,var(--accent),var(--accent-2));
+  color: #071124;
+  font-weight: 600;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: var(--transition);
+}
+.download-btn:hover {
+  opacity: 0.9;
+}
+
+
+@media (max-width:820px){
+  .nav-links{display:none}
+  .menu-btn{display:inline-flex}
+  .mobile-menu{display:block}
+  .hero{grid-template-columns:1fr;gap:20px;padding:28px 0}
+  .profile-pic{height:320px}
+  .projects{grid-template-columns:1fr}
+  .profile-pic{height:280px}
+  .contact-grid{grid-template-columns:1fr}
+}
+
+@media (max-width:420px){
+  .container{padding:0 16px}
+  .logo{width:44px;height:44px}
+  .hero{padding:20px 0}
+  .profile-pic{height:220px}
+  .project-img{height:140px}
+}
+.profile-pic {
+  width: 100%;
+  height: 440px; /* pehle 420px tha → thoda extra space diya */
+  border-radius: 12px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(180deg,#0b1220,#071124); /* thoda gradient safe background */
+}
+
+.profile-pic img {
+  width: 105%;   /* thoda bada taki movement me cut na ho */
+  height: auto;
+  object-fit: cover;
+  display: block;
+  animation: updown 3s ease-in-out infinite;
+}
+
+@keyframes updown {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); } /* move thoda jyada hai to safe space bhi diya */
+}
